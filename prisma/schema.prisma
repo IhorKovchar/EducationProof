@@ -1,0 +1,13 @@
+generator client {
+    provider    = "prisma-client-js"
+    url         = env("DATABASE_URL")         
+}
+
+datasource db {
+    provider = "postgresql"
+}
+
+
+model Test {
+    id      String      @default(cuid())    @unique
+}
